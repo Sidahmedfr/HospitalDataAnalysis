@@ -1,0 +1,7 @@
+PatientID,Age,Sex,BloodPressure,Cholesterol,Diagnosis 
+P001,54,M,140,230,Hypertension 
+P002,67,F,150,210,Diabetes 
+P003,29,M,120,180,Healthy 
+P004,45,F,130,250,Hypercholesterol 
+P005,72,F,160,260,Hypertension 
+P006,38,M,125,190,Healthy 
